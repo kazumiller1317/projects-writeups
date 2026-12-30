@@ -1,0 +1,23 @@
+# File di sistema (Windows, macOS, Linux)
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# File temporanei di editor / Obsidian
+*.swp
+*.swo
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Segreti, chiavi e dump di rete (mai su GitHub!)
+.env
+*.pem
+*.key
+*.pfx
+*.pcap
+*.pcapng
+client.keys
+authd.pass
+credentials.env
